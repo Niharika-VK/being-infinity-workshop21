@@ -24,7 +24,7 @@ function toggleuser(){
     userGender.innerHTML = users[CurId].gender;
     userImage.src = users[CurId].image;
 }
-function randomUser() {
+function randomuser() {
     fetch('https://randomuser.me/api/')
         .then(function(res) {
             return res.json();
